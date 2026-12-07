@@ -368,6 +368,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <div class="bar">
   <b>木哲 VI 手册</b>
   <span>A4 横向 · 20 页</span>
+  <button id="zoom-toggle" aria-pressed="false">缩放</button>
   <button onclick="window.print()">导出 PDF</button>
 </div>
 
@@ -1825,13 +1826,16 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <style>
 #zoom-badge{position:fixed;right:18px;bottom:18px;z-index:120;background:#10331A;color:#fff;font:700 12px/1 "Source Han Sans SC","Noto Sans SC",sans-serif;letter-spacing:.08em;padding:9px 15px;border-radius:999px;opacity:0;transform:translateY(6px);transition:opacity .25s,transform .25s;pointer-events:none}
 #zoom-badge.on{opacity:1;transform:translateY(0)}
+#zoom-toggle.on{background:var(--fresh)}
 @media print{#zoom-badge{display:none}}
+@media (pointer:coarse){#zoom-toggle{display:none}}
 </style>
 <script>
 (function(){
   var area=document.getElementById('zoom-area');
   if(!area||!window.matchMedia||!matchMedia('(pointer:fine)').matches)return;
-  var z=1,saved=1,badge=null,timer=null;
+  var z=1,saved=1,mode=false,badge=null,timer=null;
+  var btn=document.getElementById('zoom-toggle');
   function show(){
     if(!badge){badge=document.createElement('div');badge.id='zoom-badge';document.body.appendChild(badge)}
     badge.textContent=Math.round(z*100)+'%';
@@ -1840,7 +1844,14 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
     timer=setTimeout(function(){badge.classList.remove('on')},900);
   }
   function apply(){area.style.zoom=z;show()}
+  btn.addEventListener('click',function(){
+    mode=!mode;
+    btn.classList.toggle('on',mode);
+    btn.setAttribute('aria-pressed',mode?'true':'false');
+    if(mode)apply();
+  });
   document.addEventListener('wheel',function(e){
+    if(!mode)return;
     if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
     var t=e.target;
     if(t&&t.closest&&(t.closest('.bar')||t.closest('#gate')))return;
@@ -1848,7 +1859,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
     z=Math.min(3,Math.max(.3,z*(e.deltaY<0?1.12:1/1.12)));
     apply();
   },{passive:false});
-  area.addEventListener('dblclick',function(){z=1;apply()});
+  area.addEventListener('dblclick',function(){if(mode){z=1;apply()}});
   window.addEventListener('beforeprint',function(){saved=z;area.style.zoom=1});
   window.addEventListener('afterprint',function(){area.style.zoom=saved});
 })();
