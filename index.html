@@ -1846,6 +1846,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
   function apply(){area.style.zoom=z;show()}
   btn.addEventListener('click',function(){
     mode=!mode;
+    btn.textContent=mode?'滚动':'缩放';
     btn.classList.toggle('on',mode);
     btn.setAttribute('aria-pressed',mode?'true':'false');
     if(mode)apply();
