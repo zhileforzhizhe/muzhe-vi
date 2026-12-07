@@ -5,13 +5,13 @@
 <title>木哲 wood wisdom — VI 视觉识别手册</title>
 <style>
 /* ---------- 打包字体（按手册用字子集化 woff2，离线可用） ---------- */
-@font-face{font-family:"Source Han Sans SC";src:url("fonts/SourceHanSansSC-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Source Han Sans SC";src:url("fonts/SourceHanSansSC-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Source Han Sans SC";src:url("fonts/SourceHanSansSC-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:"Source Han Sans SC";src:url("fonts/SourceHanSansSC-Heavy.woff2") format("woff2");font-weight:900;font-display:swap}
-@font-face{font-family:"Source Han Serif SC";src:url("fonts/SourceHanSerifSC-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Source Han Serif SC";src:url("fonts/SourceHanSerifSC-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:"Space Grotesk";src:url("fonts/SpaceGrotesk.ttf") format("truetype");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Source Han Sans SC";src:url("https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-SourceHanSansSC-Regular.woff2") format("woff2"),url("fonts/SourceHanSansSC-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Source Han Sans SC";src:url("https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-SourceHanSansSC-Medium.woff2") format("woff2"),url("fonts/SourceHanSansSC-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Source Han Sans SC";src:url("https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-SourceHanSansSC-Bold.woff2") format("woff2"),url("fonts/SourceHanSansSC-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Source Han Sans SC";src:url("https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-SourceHanSansSC-Heavy.woff2") format("woff2"),url("fonts/SourceHanSansSC-Heavy.woff2") format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:"Source Han Serif SC";src:url("https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-SourceHanSerifSC-Regular.woff2") format("woff2"),url("fonts/SourceHanSerifSC-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Source Han Serif SC";src:url("https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-SourceHanSerifSC-Bold.woff2") format("woff2"),url("fonts/SourceHanSerifSC-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url("https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-SpaceGrotesk.ttf") format("truetype"),url("fonts/SpaceGrotesk.ttf") format("truetype");font-weight:300 700;font-display:swap}
 
 /* ============================================================
    木哲 wood wisdom · VI 视觉识别手册
@@ -368,17 +368,16 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <div class="bar">
   <b>木哲 VI 手册</b>
   <span>A4 横向 · 20 页</span>
-  <button onclick="VISRequests&amp;&amp;VISRequests.start()">编辑请求</button>
-  <button onclick="window.open('版本预览.html','_blank')">版本预览</button>
   <button onclick="window.print()">导出 PDF</button>
 </div>
 
 <!-- ==================== 00 封面 ==================== -->
+<div id="zoom-area">
 <section class="page cover">
   <div class="wedge"></div>
   <div class="wedge2"></div>
   <div class="inner">
-    <img class="logo" src="assets/mark-line-white.svg" alt="木哲标志">
+    <img class="logo" src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-line-white.svg" onerror="this.onerror=null;this.src='assets/mark-line-white.svg'" alt="木哲标志">
     <h2>木哲服饰店</h2>
     <div class="en">WOOD&nbsp;&nbsp;WISDOM</div>
     <div class="ttl">VI 视觉识别手册</div>
@@ -391,7 +390,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <!-- ==================== 01 目录 ==================== -->
 <section class="page">
   <header class="hd">
-    <div class="mark"><img src="assets/mark-tricolor-white.svg" alt=""></div>
+    <div class="mark"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt=""></div>
     <div class="part">M</div><div class="pname">目录</div><div class="sec">CONTENTS</div>
     <div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div>
   </header>
@@ -434,7 +433,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <!-- ==================== 02 前言 ==================== -->
 <section class="page">
   <header class="hd">
-    <div class="mark"><img src="assets/mark-tricolor-white.svg" alt=""></div>
+    <div class="mark"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt=""></div>
     <div class="part">M</div><div class="pname">开篇</div><div class="sec">前言</div>
     <div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div>
   </header>
@@ -466,7 +465,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <!-- ==================== 03 A-1 标志设计 ==================== -->
 <section class="page">
   <header class="hd">
-    <div class="mark"><img src="assets/mark-tricolor-white.svg" alt=""></div>
+    <div class="mark"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt=""></div>
     <div class="part">A</div><div class="pname">基础部分</div><div class="sec">A-1 标志设计</div>
     <div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div>
   </header>
@@ -481,25 +480,25 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
       <div class="evogrid" style="grid-template-rows:24mm 9mm 24mm">
         <div style="grid-row:1/4;display:grid;grid-template-rows:24mm 9mm 24mm;border:.35mm dashed var(--line);border-radius:1.2mm;background:rgba(43,102,57,.03)">
           <div style="grid-row:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1mm">
-            <img src="assets/insp-ginkgo-warm.jpg" alt="银杏叶照片" style="max-height:16mm;max-width:86%;object-fit:contain">
+            <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-insp-ginkgo-warm.jpg" onerror="this.onerror=null;this.src='assets/insp-ginkgo-warm.jpg'" alt="银杏叶照片" style="max-height:16mm;max-width:86%;object-fit:contain">
             <div style="font-family:var(--sans);font-size:2.15mm;letter-spacing:.04em;color:var(--grass)">设计灵感 · 银杏叶</div>
           </div>
           <div style="grid-row:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1mm">
-            <img src="assets/insp-ballet.jpg" alt="芭蕾舞剪影" style="max-height:16mm;max-width:86%;object-fit:contain">
+            <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-insp-ballet.jpg" onerror="this.onerror=null;this.src='assets/insp-ballet.jpg'" alt="芭蕾舞剪影" style="max-height:16mm;max-width:86%;object-fit:contain">
             <div style="font-family:var(--sans);font-size:2.15mm;letter-spacing:.04em;color:var(--grass)">设计灵感 · 芭蕾舞者</div>
           </div>
         </div>
         <div class="evo-arr" style="grid-column:2;grid-row:1"><svg viewBox="0 0 40 16"><path d="M2 8H30M24 2l8 6-8 6" style="fill:none;stroke:var(--grass);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"/></svg></div>
-        <figure style="grid-column:3;grid-row:1"><img src="assets/evo-skirt-ginkgo.svg" alt="银杏叶裙形演变图形" style="max-height:16mm"><figcaption>演变图形 · 银杏叶裙形</figcaption></figure>
+        <figure style="grid-column:3;grid-row:1"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-evo-skirt-ginkgo.svg" onerror="this.onerror=null;this.src='assets/evo-skirt-ginkgo.svg'" alt="银杏叶裙形演变图形" style="max-height:16mm"><figcaption>演变图形 · 银杏叶裙形</figcaption></figure>
         <div style="grid-column:3;grid-row:2;display:grid;place-items:center"><span style="font-family:var(--latin);font-weight:700;font-size:5.5mm;color:var(--grass);line-height:1">＋</span></div>
         <div class="evo-arr" style="grid-column:2;grid-row:3"><svg viewBox="0 0 40 16"><path d="M2 8H30M24 2l8 6-8 6" style="fill:none;stroke:var(--grass);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"/></svg></div>
-        <figure style="grid-column:3;grid-row:3"><img src="assets/evo-dancer-full.svg" alt="人形舞者演变图形" style="max-height:16mm"><figcaption>演变图形 · 人形舞者</figcaption></figure>
+        <figure style="grid-column:3;grid-row:3"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-evo-dancer-full.svg" onerror="this.onerror=null;this.src='assets/evo-dancer-full.svg'" alt="人形舞者演变图形" style="max-height:16mm"><figcaption>演变图形 · 人形舞者</figcaption></figure>
       </div>
       <div style="display:grid;grid-template-columns:1fr 7mm 1fr;gap:2.5mm;height:6mm">
         <div></div><div></div>
         <div style="display:grid;place-items:center"><svg viewBox="0 0 16 40" style="height:6mm;width:auto"><path d="M8 2V28M2 22l6 8 6-8" style="fill:none;stroke:var(--grass);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round"/></svg></div>
       </div>
-      <div class="efinal2"><img src="assets/mark-tricolor.svg" alt="木哲标志"><div class="cap" style="margin-top:1.5mm">最终标志 · 拼合 THE MARK</div></div>
+      <div class="efinal2"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor.svg'" alt="木哲标志"><div class="cap" style="margin-top:1.5mm">最终标志 · 拼合 THE MARK</div></div>
     </div>
 
     <div style="display:flex;flex-direction:column;justify-content:space-between">
@@ -523,7 +522,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <!-- ==================== 04 A-1.1 标志多形式 ==================== -->
 <section class="page">
   <header class="hd">
-    <div class="mark"><img src="assets/mark-tricolor-white.svg" alt=""></div>
+    <div class="mark"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt=""></div>
     <div class="part">A</div><div class="pname">基础部分</div><div class="sec">A-1.1 标志多形式</div>
     <div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div>
   </header>
@@ -563,27 +562,27 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
       </div>
       <div class="mv-grid">
         <div class="mv-card">
-          <div class="pic"><img src="assets/mark-tricolor.svg" alt="彩色版"></div>
+          <div class="pic"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor.svg'" alt="彩色版"></div>
           <div class="capb"><div class="cap" style="margin:0;color:var(--ink)">① 彩色版</div><div class="cap" style="margin:.4mm 0 0;font-size:1.9mm">FULL COLOUR</div></div>
         </div>
         <div class="mv-card">
-          <div class="pic"><img src="assets/mark-ink.svg" alt="单色版"></div>
+          <div class="pic"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-ink.svg" onerror="this.onerror=null;this.src='assets/mark-ink.svg'" alt="单色版"></div>
           <div class="capb"><div class="cap" style="margin:0;color:var(--ink)">② 单色版</div><div class="cap" style="margin:.4mm 0 0;font-size:1.9mm">MONO</div></div>
         </div>
         <div class="mv-card">
-          <div class="pic"><img src="assets/mark-line.svg" alt="线条版"></div>
+          <div class="pic"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-line.svg" onerror="this.onerror=null;this.src='assets/mark-line.svg'" alt="线条版"></div>
           <div class="capb"><div class="cap" style="margin:0;color:var(--ink)">③ 线条版</div><div class="cap" style="margin:.4mm 0 0;font-size:1.9mm">LINE</div></div>
         </div>
         <div class="mv-card">
-          <div class="pic" style="background:#EAE2CC"><img src="assets/mark-light.svg" alt="浅色单色版"></div>
+          <div class="pic" style="background:#EAE2CC"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-light.svg" onerror="this.onerror=null;this.src='assets/mark-light.svg'" alt="浅色单色版"></div>
           <div class="capb"><div class="cap" style="margin:0;color:var(--ink)">④ 浅色单色版</div><div class="cap" style="margin:.4mm 0 0;font-size:1.9mm">LIGHT MONO</div></div>
         </div>
         <div class="mv-card">
-          <div class="pic" style="background:var(--ink)"><img src="assets/mark-tricolor-white.svg" alt="反白版·墨绿底"></div>
+          <div class="pic" style="background:var(--ink)"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt="反白版·墨绿底"></div>
           <div class="capb"><div class="cap" style="margin:0;color:var(--ink)">⑤ 反白版 · 墨绿底</div><div class="cap" style="margin:.4mm 0 0;font-size:1.9mm">REVERSED</div></div>
         </div>
         <div class="mv-card">
-          <div class="pic" style="background:#000"><img src="assets/mark-tricolor-white.svg" alt="反白版·黑底"></div>
+          <div class="pic" style="background:#000"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt="反白版·黑底"></div>
           <div class="capb"><div class="cap" style="margin:0;color:var(--ink)">⑥ 反白版 · 黑底</div><div class="cap" style="margin:.4mm 0 0;font-size:1.9mm">REVERSED</div></div>
         </div>
       </div>
@@ -596,7 +595,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <!-- ==================== 05 A-2 标准字 ==================== -->
 <section class="page">
   <header class="hd">
-    <div class="mark"><img src="assets/mark-tricolor-white.svg" alt=""></div>
+    <div class="mark"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt=""></div>
     <div class="part">A</div><div class="pname">基础部分</div><div class="sec">A-2 标准字</div>
     <div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div>
   </header>
@@ -613,21 +612,21 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
           <div style="display:flex;align-items:stretch;gap:1.5mm">
             <div style="flex:1;min-width:0">
               <div style="position:relative;height:44mm;border:.25mm solid var(--line);border-radius:1.2mm;overflow:hidden">
-                <img src="assets/word-original.png" alt="中文原始字（思源黑体 Heavy）" style="position:absolute;inset:2mm;width:calc(100% - 4mm);height:calc(100% - 4mm);object-fit:contain">
+                <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-word-original.png" onerror="this.onerror=null;this.src='assets/word-original.png'" alt="中文原始字（思源黑体 Heavy）" style="position:absolute;inset:2mm;width:calc(100% - 4mm);height:calc(100% - 4mm);object-fit:contain">
               </div>
               <div class="cap" style="text-align:center;margin:1.5mm 0 0">① 原始字</div>
             </div>
             <div style="display:grid;place-items:center;font-family:var(--latin);font-weight:700;font-size:4.5mm;color:var(--grass)">→</div>
             <div style="flex:1;min-width:0">
               <div style="position:relative;height:44mm;border:.25mm solid var(--line);border-radius:1.2mm;overflow:hidden">
-                <img src="assets/word-traced.png" alt="矢量描摹稿" style="position:absolute;inset:2mm;width:calc(100% - 4mm);height:calc(100% - 4mm);object-fit:contain">
+                <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-word-traced.png" onerror="this.onerror=null;this.src='assets/word-traced.png'" alt="矢量描摹稿" style="position:absolute;inset:2mm;width:calc(100% - 4mm);height:calc(100% - 4mm);object-fit:contain">
               </div>
               <div class="cap" style="text-align:center;margin:1.5mm 0 0">② 设计</div>
             </div>
             <div style="display:grid;place-items:center;font-family:var(--latin);font-weight:700;font-size:4.5mm;color:var(--grass)">→</div>
             <div style="flex:1;min-width:0">
               <div style="position:relative;height:44mm;border:.25mm solid var(--line);border-radius:1.2mm;overflow:hidden">
-                <img src="assets/word-white.png" alt="拼色定稿" style="position:absolute;inset:2mm;width:calc(100% - 4mm);height:calc(100% - 4mm);object-fit:contain">
+                <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-word-white.png" onerror="this.onerror=null;this.src='assets/word-white.png'" alt="拼色定稿" style="position:absolute;inset:2mm;width:calc(100% - 4mm);height:calc(100% - 4mm);object-fit:contain">
               </div>
               <div class="cap" style="text-align:center;margin:1.5mm 0 0">③ 配色</div>
             </div>
@@ -636,21 +635,21 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
         <div>
           <div class="cap" style="margin:0 0 1.5mm">英文字体设计 / ENGLISH WORDMARK</div>
           <div style="border:.25mm solid var(--line);border-radius:1.2mm;padding:2mm 6mm;width:fit-content;margin:0 auto">
-            <img src="assets/english-original.png" alt="英文原始字（O 未换纽扣）" style="width:68mm;display:block">
+            <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-english-original.png" onerror="this.onerror=null;this.src='assets/english-original.png'" alt="英文原始字（O 未换纽扣）" style="width:68mm;display:block">
           </div>
           <div style="display:flex;align-items:center;justify-content:center;gap:3mm;margin:.5mm 0">
             <div style="font-family:var(--latin);font-weight:700;font-size:4.5mm;color:var(--grass)">↓</div>
             <div class="cap" style="margin:0">O 换纽扣 · I 矩形化</div>
           </div>
           <div style="border:.25mm solid var(--line);border-radius:1.2mm;padding:2mm 6mm;width:fit-content;margin:0 auto">
-            <img src="assets/english-mono.png" alt="英文连写加粗定形稿" style="width:68mm;display:block">
+            <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-english-mono.png" onerror="this.onerror=null;this.src='assets/english-mono.png'" alt="英文连写加粗定形稿" style="width:68mm;display:block">
           </div>
           <div style="display:flex;align-items:center;justify-content:center;gap:3mm;margin:.5mm 0">
             <div style="font-family:var(--latin);font-weight:700;font-size:4.5mm;color:var(--grass)">↓</div>
             <div class="cap" style="margin:0">配色</div>
           </div>
           <div style="border:.25mm solid var(--line);border-radius:1.2mm;padding:2mm 6mm;width:fit-content;margin:0 auto;background:rgba(43,102,57,.03)">
-            <img src="assets/english-name.png" alt="英文定稿" style="width:68mm;display:block">
+            <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-english-name.png" onerror="this.onerror=null;this.src='assets/english-name.png'" alt="英文定稿" style="width:68mm;display:block">
           </div>
         </div>
       </div>
@@ -677,7 +676,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <!-- ==================== 06 A-3 印刷字体 ==================== -->
 <section class="page">
   <header class="hd">
-    <div class="mark"><img src="assets/mark-tricolor-white.svg" alt=""></div>
+    <div class="mark"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt=""></div>
     <div class="part">A</div><div class="pname">基础部分</div><div class="sec">A-3 印刷字体</div>
     <div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div>
   </header>
@@ -741,7 +740,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <!-- ==================== 07 A-4 标准色彩 ==================== -->
 <section class="page">
   <header class="hd">
-    <div class="mark"><img src="assets/mark-tricolor-white.svg" alt=""></div>
+    <div class="mark"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt=""></div>
     <div class="part">A</div><div class="pname">基础部分</div><div class="sec">A-4 标准色彩</div>
     <div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div>
   </header>
@@ -755,7 +754,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:4mm">
         <div>
           <div class="mock" style="width:100%;aspect-ratio:4/5;padding:0">
-            <img src="assets/colour-calm.jpg" alt="沉稳 · 色彩灵感照片" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+            <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-colour-calm.jpg" onerror="this.onerror=null;this.src='assets/colour-calm.jpg'" alt="沉稳 · 色彩灵感照片" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
           </div>
           <div style="display:flex;flex-direction:column;align-items:center;gap:.5mm;padding:1.2mm 0 1mm">
             <div style="font-family:var(--sans);font-size:3.2mm;letter-spacing:.28em;color:var(--ink)">沉　稳</div>
@@ -768,7 +767,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
           </div></div>
         <div>
           <div class="mock" style="width:100%;aspect-ratio:4/5;padding:0">
-            <img src="assets/colour-plain.jpg" alt="质朴 · 色彩灵感照片" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+            <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-colour-plain.jpg" onerror="this.onerror=null;this.src='assets/colour-plain.jpg'" alt="质朴 · 色彩灵感照片" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
           </div>
           <div style="display:flex;flex-direction:column;align-items:center;gap:.5mm;padding:1.2mm 0 1mm">
             <div style="font-family:var(--sans);font-size:3.2mm;letter-spacing:.28em;color:var(--ink)">质　朴</div>
@@ -781,7 +780,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
           </div></div>
         <div>
           <div class="mock" style="width:100%;aspect-ratio:4/5;padding:0">
-            <img src="assets/colour-fresh.jpg" alt="清新 · 色彩灵感照片" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+            <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-colour-fresh.jpg" onerror="this.onerror=null;this.src='assets/colour-fresh.jpg'" alt="清新 · 色彩灵感照片" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
           </div>
           <div style="display:flex;flex-direction:column;align-items:center;gap:.5mm;padding:1.2mm 0 1mm">
             <div style="font-family:var(--sans);font-size:3.2mm;letter-spacing:.28em;color:var(--ink)">清　新</div>
@@ -846,7 +845,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
   .a-lab b{font-family:var(--latin);color:var(--fresh);margin-right:1.4mm}
   .a-lab small{display:block;font-family:var(--latin);font-weight:500;font-size:1.8mm;color:var(--grass);letter-spacing:.1em;margin-top:.8mm}
   </style>
-  <header class="hd"><div class="mark"><img src="assets/mark-tricolor-white.svg" alt=""></div><div class="part">A</div><div class="pname">基础部分</div><div class="sec">A-5 辅助图形 · 制衣工艺</div><div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div></header>
+  <header class="hd"><div class="mark"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt=""></div><div class="part">A</div><div class="pname">基础部分</div><div class="sec">A-5 辅助图形 · 制衣工艺</div><div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div></header>
   <div class="body" style="display:flex;flex-direction:column">
     <div class="kicker">GRAPHIC ELEMENTS · CRAFT</div>
     <h1>辅助图形 · 制衣工艺<small>AUXILIARY GRAPHICS · CRAFT</small></h1>
@@ -892,7 +891,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
   .a-lab b{font-family:var(--latin);color:var(--fresh);margin-right:1.4mm}
   .a-lab small{display:block;font-family:var(--latin);font-weight:500;font-size:1.8mm;color:var(--grass);letter-spacing:.1em;margin-top:.8mm}
   </style>
-  <header class="hd"><div class="mark"><img src="assets/mark-tricolor-white.svg" alt=""></div><div class="part">A</div><div class="pname">基础部分</div><div class="sec">A-5 辅助图形 · 自然草木</div><div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div></header>
+  <header class="hd"><div class="mark"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt=""></div><div class="part">A</div><div class="pname">基础部分</div><div class="sec">A-5 辅助图形 · 自然草木</div><div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div></header>
   <div class="body" style="display:flex;flex-direction:column">
     <div class="kicker">GRAPHIC ELEMENTS · NATURE</div>
     <h1>辅助图形 · 自然草木<small>AUXILIARY GRAPHICS · NATURE</small></h1>
@@ -917,7 +916,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <!-- ==================== 10 A-6 吉祥物 ==================== -->
 <section class="page">
   <header class="hd">
-    <div class="mark"><img src="assets/mark-tricolor-white.svg" alt=""></div>
+    <div class="mark"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt=""></div>
     <div class="part">A</div><div class="pname">基础部分</div><div class="sec">A-6 吉祥物</div>
     <div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div>
   </header>
@@ -931,7 +930,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
       <div>
         <div class="cap" style="margin:0 0 2mm">设计依据标注 / DESIGN SOURCES</div>
         <div style="position:relative;height:61mm;aspect-ratio:1375/1400;margin:0 auto">
-          <img src="assets/mascot.png" alt="吉祥物正视图" style="width:100%;height:100%;object-fit:contain">
+          <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mascot.png" onerror="this.onerror=null;this.src='assets/mascot.png'" alt="吉祥物正视图" style="width:100%;height:100%;object-fit:contain">
           <div style="position:absolute;left:55%;top:4%;width:20%;height:22%;border:.4mm dashed #8C8C8C;border-radius:50%"></div>
           <div style="position:absolute;left:75%;top:calc(15% - .2mm);width:25%;border-top:.4mm dashed #8C8C8C"></div>
           <div style="position:absolute;left:calc(100% + 2mm);top:15%;transform:translateY(-50%);white-space:nowrap;font-family:var(--sans);font-size:2.5mm;color:var(--ink)"><b style="color:#8C8C8C">①</b> 猫科耳形 · 灵性敏捷</div>
@@ -948,9 +947,9 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
                线的位置来自 PNG 实测轮廓：front 179/1230、side 60/1188、back 182/1201（alpha>200 行），
                颈部（围巾中心）实测均在跨度 53% 处；线均为灰色半透明 0.28mm，贴合图形轮廓而非图片边界 -->
           <div style="position:relative;height:30.3mm">
-            <img src="assets/mascot.png" alt="吉祥物正视图" style="position:absolute;left:16.666%;top:-5.11mm;height:39.96mm;transform:translateX(-50%)">
-            <img src="assets/mascot-side.png" alt="吉祥物侧视图" style="position:absolute;left:50%;top:-1.6mm;height:37.23mm;transform:translateX(-50%)">
-            <img src="assets/mascot-back.png" alt="吉祥物背视图" style="position:absolute;left:83.333%;top:-5.36mm;height:41.2mm;transform:translateX(-50%)">
+            <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mascot.png" onerror="this.onerror=null;this.src='assets/mascot.png'" alt="吉祥物正视图" style="position:absolute;left:16.666%;top:-5.11mm;height:39.96mm;transform:translateX(-50%)">
+            <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mascot-side.png" onerror="this.onerror=null;this.src='assets/mascot-side.png'" alt="吉祥物侧视图" style="position:absolute;left:50%;top:-1.6mm;height:37.23mm;transform:translateX(-50%)">
+            <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mascot-back.png" onerror="this.onerror=null;this.src='assets/mascot-back.png'" alt="吉祥物背视图" style="position:absolute;left:83.333%;top:-5.36mm;height:41.2mm;transform:translateX(-50%)">
             <div style="position:absolute;left:0;right:0;top:-.14mm;height:.28mm;background:rgba(128,128,128,.5)"></div>
             <div style="position:absolute;left:0;right:0;top:15.76mm;height:.28mm;background:rgba(128,128,128,.5)"></div>
             <div style="position:absolute;left:0;right:0;top:29.86mm;height:.28mm;background:rgba(128,128,128,.5)"></div>
@@ -986,7 +985,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <!-- ==================== 11 A-7 组合规范 ==================== -->
 <section class="page">
   <header class="hd">
-    <div class="mark"><img src="assets/mark-tricolor-white.svg" alt=""></div>
+    <div class="mark"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt=""></div>
     <div class="part">A</div><div class="pname">基础部分</div><div class="sec">A-7 组合规范</div>
     <div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div>
   </header>
@@ -1096,7 +1095,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <!-- ==================== 12 B-1 环境导视 ==================== -->
 <section class="page">
   <header class="hd">
-    <div class="mark"><img src="assets/mark-tricolor-white.svg" alt=""></div>
+    <div class="mark"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt=""></div>
     <div class="part">B</div><div class="pname">应用部分</div><div class="sec">B-1 环境导视</div>
     <div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div>
   </header>
@@ -1116,7 +1115,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
             <div style="font-family:var(--latin);font-size:1.6mm;letter-spacing:.2em;color:#9aa89c;margin-bottom:1.2mm">VECTOR DRAFT · 矢量设计稿</div>
             <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.6mm">
               <div style="height:11mm;background:#10331A;border-radius:.6mm;display:flex;align-items:center;padding:0 2.5mm;gap:2.2mm">
-                <img src="assets/mark-tricolor-white.svg" style="height:5.4mm" alt="标志">
+                <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" style="height:5.4mm" alt="标志">
                 <div style="width:.25mm;height:7mm;background:rgba(255,255,255,.3)"></div>
                 <div>
                   <div style="font-family:var(--sans);font-weight:900;font-size:3.7mm;letter-spacing:.2em;color:#fff;line-height:1">木哲 · 服装店</div>
@@ -1134,7 +1133,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
             </div>
           </div>
           <div style="flex:1;border:.25mm solid var(--line);border-radius:1.2mm;overflow:hidden;background:#eef0ea">
-            <img src="assets/signage2-facade.png" alt="门头招牌实景效果图" style="width:100%;height:100%;object-fit:cover;display:block">
+            <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-signage2-facade.png" onerror="this.onerror=null;this.src='assets/signage2-facade.png'" alt="门头招牌实景效果图" style="width:100%;height:100%;object-fit:cover;display:block">
           </div>
         </div>
       </div>
@@ -1151,7 +1150,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
                 <div style="position:absolute;right:1.4mm;top:1.4mm;width:1.3mm;height:1.3mm;border-radius:50%;background:linear-gradient(135deg,#E8E8E8,#9A9A9A)"></div>
                 <div style="position:absolute;left:1.4mm;bottom:1.4mm;width:1.3mm;height:1.3mm;border-radius:50%;background:linear-gradient(135deg,#E8E8E8,#9A9A9A)"></div>
                 <div style="position:absolute;right:1.4mm;bottom:1.4mm;width:1.3mm;height:1.3mm;border-radius:50%;background:linear-gradient(135deg,#E8E8E8,#9A9A9A)"></div>
-                <img src="assets/mark-tricolor-white.svg" style="height:8.6mm" alt="标志">
+                <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" style="height:8.6mm" alt="标志">
                 <div style="font-family:var(--sans);font-weight:900;font-size:3.5mm;letter-spacing:.3em;color:#fff;text-indent:.3em">试衣间</div>
                 <div style="font-family:var(--latin);font-size:1.55mm;letter-spacing:.08em;color:var(--fresh);text-indent:.08em">FITTING ROOM</div>
               </div>
@@ -1159,7 +1158,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
             </div>
           </div>
           <div style="flex:1;border:.25mm solid var(--line);border-radius:1.2mm;overflow:hidden;background:#eef0ea">
-            <img src="assets/signage2-fitting.png" alt="试衣间门牌实景效果图" style="width:100%;height:100%;object-fit:cover;display:block">
+            <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-signage2-fitting.png" onerror="this.onerror=null;this.src='assets/signage2-fitting.png'" alt="试衣间门牌实景效果图" style="width:100%;height:100%;object-fit:cover;display:block">
           </div>
         </div>
       </div>
@@ -1178,7 +1177,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
                 <div style="position:absolute;top:0;left:15mm;width:18mm;height:34mm;background:#0E2C1B;overflow:hidden">
                   <!-- 标志：13.6mm 视窗（新标墨迹满高 13.6mm），距顶 2.05mm（墨迹 2.05–15.65mm，占位与旧版一致） -->
                   <div style="position:absolute;top:2.05mm;left:0;width:100%;text-align:center">
-                    <img src="assets/mark-tricolor-white.svg" style="height:13.6mm;width:auto;display:block;margin:0 auto" alt="标志">
+                    <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" style="height:13.6mm;width:auto;display:block;margin:0 auto" alt="标志">
                   </div>
                   <!-- 分隔线：15mm 宽，距顶 17.8mm，粗 0.08mm -->
                   <div style="position:absolute;top:17.8mm;left:1.5mm;width:15mm;height:.08mm;background:rgba(255,255,255,.55)"></div>
@@ -1222,7 +1221,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
             </div>
           </div>
           <div style="flex:1;border:.25mm solid var(--line);border-radius:1.2mm;overflow:hidden;background:#eef0ea">
-            <img src="assets/signage2-totem.png" alt="落地导览立牌实景效果图" style="width:100%;height:100%;object-fit:cover;display:block">
+            <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-signage2-totem.png" onerror="this.onerror=null;this.src='assets/signage2-totem.png'" alt="落地导览立牌实景效果图" style="width:100%;height:100%;object-fit:cover;display:block">
           </div>
         </div>
       </div>
@@ -1239,7 +1238,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
                 <div style="width:.35mm;height:100%;background:#C5A059"></div>
               </div>
               <div style="width:48mm;height:36mm;box-sizing:border-box;background:#0E2C1B;border:1.3mm solid #C9A876;border-radius:.5mm;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.8mm;font-family:var(--sans)">
-                <img src="assets/mark-tricolor-white.svg" alt="标志" style="height:13.1mm;width:auto;display:block">
+                <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt="标志" style="height:13.1mm;width:auto;display:block">
                 <div style="color:#fff;font-size:8mm;font-weight:900;letter-spacing:1.2mm;text-indent:1.2mm;line-height:1;white-space:nowrap">木哲</div>
                 <div style="color:#A4C639;font-size:3mm;letter-spacing:.8mm;text-indent:.8mm;font-weight:500;line-height:1;font-family:var(--latin);white-space:nowrap">wood wisdom</div>
               </div>
@@ -1248,7 +1247,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
             </div>
           </div>
           <div style="flex:1;border:.25mm solid var(--line);border-radius:1.2mm;overflow:hidden;background:#eef0ea">
-            <img src="assets/signage2-hanging.png" alt="悬挂分区吊牌实景效果图" style="width:100%;height:100%;object-fit:cover;display:block">
+            <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-signage2-hanging.png" onerror="this.onerror=null;this.src='assets/signage2-hanging.png'" alt="悬挂分区吊牌实景效果图" style="width:100%;height:100%;object-fit:cover;display:block">
           </div>
         </div>
       </div>
@@ -1268,7 +1267,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <!-- ==================== 13 B-2 灯箱广告 ==================== -->
 <section class="page">
   <header class="hd">
-    <div class="mark"><img src="assets/mark-tricolor-white.svg" alt=""></div>
+    <div class="mark"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt=""></div>
     <div class="part">B</div><div class="pname">应用部分</div><div class="sec">B-2 灯箱广告</div>
     <div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div>
   </header>
@@ -1281,21 +1280,21 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
     <div style="flex:1;display:flex;gap:6mm;align-items:center;min-height:0;margin-top:1.5mm">
       <div style="display:flex;gap:3mm;flex:none">
         <div style="width:35mm">
-          <div class="mock" style="width:100%;aspect-ratio:45.3/68"><img src="assets/promo-poster-1.png" alt="海报一" style="width:100%;height:100%;object-fit:cover"></div>
+          <div class="mock" style="width:100%;aspect-ratio:45.3/68"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-promo-poster-1.png" onerror="this.onerror=null;this.src='assets/promo-poster-1.png'" alt="海报一" style="width:100%;height:100%;object-fit:cover"></div>
           <div class="cap" style="text-align:center;margin:1mm 0 0">海报 01</div>
         </div>
         <div style="width:35mm">
-          <div class="mock" style="width:100%;aspect-ratio:45.3/68"><img src="assets/promo-poster-2.png" alt="海报二" style="width:100%;height:100%;object-fit:cover"></div>
+          <div class="mock" style="width:100%;aspect-ratio:45.3/68"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-promo-poster-2.png" onerror="this.onerror=null;this.src='assets/promo-poster-2.png'" alt="海报二" style="width:100%;height:100%;object-fit:cover"></div>
           <div class="cap" style="text-align:center;margin:1mm 0 0">海报 02</div>
         </div>
         <div style="width:35mm">
-          <div class="mock" style="width:100%;aspect-ratio:45.3/68"><img src="assets/promo-poster-3.png" alt="海报三" style="width:100%;height:100%;object-fit:cover"></div>
+          <div class="mock" style="width:100%;aspect-ratio:45.3/68"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-promo-poster-3.png" onerror="this.onerror=null;this.src='assets/promo-poster-3.png'" alt="海报三" style="width:100%;height:100%;object-fit:cover"></div>
           <div class="cap" style="text-align:center;margin:1mm 0 0">海报 03</div>
         </div>
       </div>
 
       <div style="flex:1;min-width:0">
-        <div class="mock" style="width:100%;aspect-ratio:1536/1024"><img src="assets/promo-lightbox.png" alt="灯箱实景" style="width:100%;height:100%;object-fit:cover"></div>
+        <div class="mock" style="width:100%;aspect-ratio:1536/1024"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-promo-lightbox.png" onerror="this.onerror=null;this.src='assets/promo-lightbox.png'" alt="灯箱实景" style="width:100%;height:100%;object-fit:cover"></div>
         <div class="cap" style="text-align:center;margin:1mm 0 0">系列海报 · 地铁通道立式灯箱实景　LIGHTBOX IN METRO STATION</div>
       </div>
     </div>
@@ -1311,7 +1310,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <!-- ==================== 14 B-3 印刷品 ==================== -->
 <section class="page">
   <header class="hd">
-    <div class="mark"><img src="assets/mark-tricolor-white.svg" alt=""></div>
+    <div class="mark"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt=""></div>
     <div class="part">B</div><div class="pname">应用部分</div><div class="sec">B-3 印刷品</div>
     <div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div>
   </header>
@@ -1324,25 +1323,25 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
     <div style="flex:1;display:flex;gap:6mm;align-items:center;min-height:0;margin-top:1.5mm">
       <div style="display:grid;grid-template-columns:repeat(2,50mm);gap:4mm;flex:none">
         <div>
-          <div class="mock" style="width:100%;aspect-ratio:1500/1064"><img src="assets/promo-postcard-front.png" alt="明信片正面" style="width:100%;height:100%;object-fit:cover"></div>
+          <div class="mock" style="width:100%;aspect-ratio:1500/1064"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-promo-postcard-front.png" onerror="this.onerror=null;this.src='assets/promo-postcard-front.png'" alt="明信片正面" style="width:100%;height:100%;object-fit:cover"></div>
           <div class="cap" style="text-align:center;margin:1mm 0 0">明信片　正面</div>
         </div>
         <div>
-          <div class="mock" style="width:100%;aspect-ratio:1500/1064"><img src="assets/promo-postcard-back.png" alt="明信片背面" style="width:100%;height:100%;object-fit:cover"></div>
+          <div class="mock" style="width:100%;aspect-ratio:1500/1064"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-promo-postcard-back.png" onerror="this.onerror=null;this.src='assets/promo-postcard-back.png'" alt="明信片背面" style="width:100%;height:100%;object-fit:cover"></div>
           <div class="cap" style="text-align:center;margin:1mm 0 0">明信片　背面</div>
         </div>
         <div>
-          <div class="mock" style="width:100%;aspect-ratio:1700/1253"><img src="assets/promo-trifold-front.png" alt="三折页正面" style="width:100%;height:100%;object-fit:cover"></div>
+          <div class="mock" style="width:100%;aspect-ratio:1700/1253"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-promo-trifold-front.png" onerror="this.onerror=null;this.src='assets/promo-trifold-front.png'" alt="三折页正面" style="width:100%;height:100%;object-fit:cover"></div>
           <div class="cap" style="text-align:center;margin:1mm 0 0">三折页　正面</div>
         </div>
         <div>
-          <div class="mock" style="width:100%;aspect-ratio:1700/1253"><img src="assets/promo-trifold-back.png" alt="三折页背面" style="width:100%;height:100%;object-fit:cover"></div>
+          <div class="mock" style="width:100%;aspect-ratio:1700/1253"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-promo-trifold-back.png" onerror="this.onerror=null;this.src='assets/promo-trifold-back.png'" alt="三折页背面" style="width:100%;height:100%;object-fit:cover"></div>
           <div class="cap" style="text-align:center;margin:1mm 0 0">三折页　背面</div>
         </div>
       </div>
 
       <div style="flex:1;min-width:0">
-        <div class="mock" style="width:100%;aspect-ratio:2000/1055"><img src="assets/promo-mockup.jpg" alt="建模效果图" style="width:100%;height:100%;object-fit:cover"></div>
+        <div class="mock" style="width:100%;aspect-ratio:2000/1055"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-promo-mockup.jpg" onerror="this.onerror=null;this.src='assets/promo-mockup.jpg'" alt="建模效果图" style="width:100%;height:100%;object-fit:cover"></div>
         <div class="cap" style="text-align:center;margin:1mm 0 0">三折页 / 明信片　建模效果展示　MOCKUP</div>
       </div>
     </div>
@@ -1358,7 +1357,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <!-- ==================== 15 B-4 办公用品 ==================== -->
 <section class="page">
   <header class="hd">
-    <div class="mark"><img src="assets/mark-tricolor-white.svg" alt=""></div>
+    <div class="mark"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt=""></div>
     <div class="part">B</div><div class="pname">应用部分</div><div class="sec">B-4 办公用品</div>
     <div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div>
   </header>
@@ -1377,7 +1376,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
         <div style="flex:1;display:flex;align-items:center;justify-content:center">
           <div style="width:42mm;aspect-ratio:210/297;background:#F6F4EC;position:relative;padding:3mm 3.2mm;box-sizing:border-box;overflow:hidden;box-shadow:0 .3mm 1mm rgba(16,51,26,.12),0 1.2mm 3.2mm rgba(16,51,26,.18)">
             <div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:.3mm solid #C9A876;padding-bottom:1.8mm">
-              <img src="assets/mark-line.svg" alt="标志" style="height:5.6mm;width:auto;display:block">
+              <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-line.svg" onerror="this.onerror=null;this.src='assets/mark-line.svg'" alt="标志" style="height:5.6mm;width:auto;display:block">
               <div style="text-align:right;font-family:var(--sans);color:var(--ink);font-size:1.9mm;line-height:1.5">
                 <div style="font-weight:900;letter-spacing:.2em">木哲</div>
                 <div style="font-family:var(--latin);color:var(--grass);font-size:1.1mm;letter-spacing:.14em">wood wisdom</div>
@@ -1448,7 +1447,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
           <div style="width:39mm;aspect-ratio:1/1;background:#F6F4EC;position:relative;box-shadow:inset 0 0 0 .25mm #fff,0 .3mm 1mm rgba(16,51,26,.12),0 1.2mm 3.2mm rgba(16,51,26,.18);background-image:radial-gradient(rgba(36,59,40,.16) .3mm,transparent .3mm);background-size:3.8mm 3.8mm;background-position:1.9mm 7mm">
             <div style="position:absolute;top:0;left:0;right:0;height:1.3mm;background:#C9A876"></div>
             <div style="position:absolute;top:3mm;left:3mm;display:flex;align-items:center;gap:1.6mm">
-              <img src="assets/mark-line.svg" alt="标志" style="height:4.2mm;width:auto;display:block">
+              <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-line.svg" onerror="this.onerror=null;this.src='assets/mark-line.svg'" alt="标志" style="height:4.2mm;width:auto;display:block">
               <div style="font-family:var(--sans);color:var(--ink);font-size:1.8mm;font-weight:900;letter-spacing:.22em">木哲</div>
             </div>
           </div>
@@ -1511,7 +1510,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 
       <!-- 右：立体效果展示（image2.5 渲染图，1536×1024＝3:2 与框同比例，cover 零裁切） -->
       <div style="flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center">
-        <div class="mock" style="width:100%;height:auto;aspect-ratio:3/2"><img src="assets/p14-office-set.png" alt="办公四件套应用实景" style="width:100%;height:100%;object-fit:cover"></div>
+        <div class="mock" style="width:100%;height:auto;aspect-ratio:3/2"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-p14-office-set.png" onerror="this.onerror=null;this.src='assets/p14-office-set.png'" alt="办公四件套应用实景" style="width:100%;height:100%;object-fit:cover"></div>
         <div class="cap" style="text-align:center;margin:1mm 0 0">办公四件套　应用实景　MOCKUP</div>
       </div>
     </div>
@@ -1527,7 +1526,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <!-- ==================== 16 B-5 周边产品 ==================== -->
 <section class="page">
   <header class="hd">
-    <div class="mark"><img src="assets/mark-tricolor-white.svg" alt=""></div>
+    <div class="mark"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt=""></div>
     <div class="part">B</div><div class="pname">应用部分</div><div class="sec">B-5 周边产品</div>
     <div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div>
   </header>
@@ -1640,7 +1639,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
       <div style="flex:1;min-width:0;display:flex;flex-direction:column">
         <div class="cap" style="margin:0 0 1.2mm">应用实景　·　RENDER</div>
         <!-- 排版优化：mock 收为 90×90 正方形＝源图（1254×1254）原比例，零裁切——原 flex:1 满高 111.6mm 竖框下 cover 左右各裁 9.7%，照片中马克杯被切一半；顶对齐贴小标题，右下留白与袋周留白成对角呼应 -->
-        <div class="mock" style="height:90mm;flex:none"><img src="assets/p15-merch-set.png" alt="周边三件套应用实景" style="width:100%;height:100%;object-fit:cover"></div>
+        <div class="mock" style="height:90mm;flex:none"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-p15-merch-set.png" onerror="this.onerror=null;this.src='assets/p15-merch-set.png'" alt="周边三件套应用实景" style="width:100%;height:100%;object-fit:cover"></div>
       </div>
     </div>
 
@@ -1657,7 +1656,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <!-- ==================== 17 B-6 产品包装 ==================== -->
 <section class="page">
   <header class="hd">
-    <div class="mark"><img src="assets/mark-tricolor-white.svg" alt=""></div>
+    <div class="mark"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt=""></div>
     <div class="part">B</div><div class="pname">应用部分</div><div class="sec">B-6 产品包装</div>
     <div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div>
   </header>
@@ -1674,25 +1673,25 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
     <div style="flex:1;display:flex;gap:6mm;align-items:center;min-height:0;margin-top:1.5mm">
       <div style="display:grid;grid-template-columns:repeat(2,55mm);gap:3mm;flex:none">
         <div>
-          <div class="mock" style="width:100%;aspect-ratio:1200/628"><img src="assets/box-s1-white.png" alt="款式一慕白色连衣裙包装盒展开图" style="width:100%;height:100%;object-fit:contain"></div>
+          <div class="mock" style="width:100%;aspect-ratio:1200/628"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-box-s1-white.png" onerror="this.onerror=null;this.src='assets/box-s1-white.png'" alt="款式一慕白色连衣裙包装盒展开图" style="width:100%;height:100%;object-fit:contain"></div>
           <div class="cap" style="text-align:center;margin:1mm 0 0">款式一 · 慕白</div>
         </div>
         <div>
-          <div class="mock" style="width:100%;aspect-ratio:1200/628"><img src="assets/box-s1-purple.png" alt="款式一黛衣紫连衣裙包装盒展开图" style="width:100%;height:100%;object-fit:contain"></div>
+          <div class="mock" style="width:100%;aspect-ratio:1200/628"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-box-s1-purple.png" onerror="this.onerror=null;this.src='assets/box-s1-purple.png'" alt="款式一黛衣紫连衣裙包装盒展开图" style="width:100%;height:100%;object-fit:contain"></div>
           <div class="cap" style="text-align:center;margin:1mm 0 0">款式一 · 黛衣紫</div>
         </div>
         <div>
-          <div class="mock" style="width:100%;aspect-ratio:1200/628"><img src="assets/box-s2-white.png" alt="款式二米白色羊毛大衣包装盒展开图" style="width:100%;height:100%;object-fit:contain"></div>
+          <div class="mock" style="width:100%;aspect-ratio:1200/628"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-box-s2-white.png" onerror="this.onerror=null;this.src='assets/box-s2-white.png'" alt="款式二米白色羊毛大衣包装盒展开图" style="width:100%;height:100%;object-fit:contain"></div>
           <div class="cap" style="text-align:center;margin:1mm 0 0">款式二 · 米白</div>
         </div>
         <div>
-          <div class="mock" style="width:100%;aspect-ratio:1200/628"><img src="assets/box-s2-blue.png" alt="款式二浅蓝色羊毛大衣包装盒展开图" style="width:100%;height:100%;object-fit:contain"></div>
+          <div class="mock" style="width:100%;aspect-ratio:1200/628"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-box-s2-blue.png" onerror="this.onerror=null;this.src='assets/box-s2-blue.png'" alt="款式二浅蓝色羊毛大衣包装盒展开图" style="width:100%;height:100%;object-fit:contain"></div>
           <div class="cap" style="text-align:center;margin:1mm 0 0">款式二 · 浅蓝</div>
         </div>
       </div>
 
       <div style="flex:1;min-width:0">
-        <div class="mock" style="width:100%;aspect-ratio:2400/1350"><img src="assets/packaging-render.jpg" alt="产品包装效果图" style="width:100%;height:100%;object-fit:contain"></div>
+        <div class="mock" style="width:100%;aspect-ratio:2400/1350"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-packaging-render.jpg" onerror="this.onerror=null;this.src='assets/packaging-render.jpg'" alt="产品包装效果图" style="width:100%;height:100%;object-fit:contain"></div>
         <div class="cap" style="text-align:center;margin:1mm 0 0">包装盒效果图　两款各两色　PACKAGING RENDER</div>
       </div>
     </div>
@@ -1709,7 +1708,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <!-- ==================== 18 B-7 高炮广告 ==================== -->
 <section class="page">
   <header class="hd">
-    <div class="mark"><img src="assets/mark-tricolor-white.svg" alt=""></div>
+    <div class="mark"><img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-tricolor-white.svg" onerror="this.onerror=null;this.src='assets/mark-tricolor-white.svg'" alt=""></div>
     <div class="part">B</div><div class="pname">应用部分</div><div class="sec">B-7 高炮广告</div>
     <div class="brand"><span class="cn">木哲</span><span class="br"><span class="en">wood wisdom</span><span class="doc">VI视觉识别手册</span></span></div>
   </header>
@@ -1722,7 +1721,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
     <div class="cols c2 swap" style="gap:8mm;margin-top:2mm">
       <div style="display:flex;flex-direction:column;min-width:0">
         <div style="width:100%;overflow:hidden;border:.25mm solid var(--line);border-radius:1mm">
-          <img src="assets/billboard-scene.png" alt="高炮广告实景效果" style="width:100%;height:auto;display:block">
+          <img src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-billboard-scene.png" onerror="this.onerror=null;this.src='assets/billboard-scene.png'" alt="高炮广告实景效果" style="width:100%;height:auto;display:block">
         </div>
         <div class="cap" style="text-align:center;margin:1mm 0 0">高炮广告实景效果　GANTRY BILLBOARD MOCKUP</div>
         <svg viewBox="0 0 190 160" style="width:46%;height:auto;display:block;margin:2.5mm auto 0" role="img" aria-label="高炮广告结构示意图">
@@ -1810,7 +1809,7 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
 <!-- ==================== 19 封底 ==================== -->
 <section class="page back">
   <div>
-    <img class="logo" src="assets/mark-line-white.svg" alt="">
+    <img class="logo" src="https://prelookdata.oss-cn-shanghai.aliyuncs.com/resources/user_resources/e45bb10f-7cf7-4f3f-85d9-574c52c2cf3f/mz-vi-mark-line-white.svg" onerror="this.onerror=null;this.src='assets/mark-line-white.svg'" alt="">
     <div class="cn">木哲服饰店</div>
     <div class="en">WOOD&nbsp;&nbsp;WISDOM</div>
   </div>
@@ -1821,10 +1820,40 @@ table.spec td.mono{font-family:var(--latin);letter-spacing:.02em}
   </div>
   <div style="position:absolute;left:0;right:0;bottom:0;height:4.4mm;background:var(--fresh)"></div>
 </section>
+</div>
 
+<style>
+#zoom-badge{position:fixed;right:18px;bottom:18px;z-index:120;background:#10331A;color:#fff;font:700 12px/1 "Source Han Sans SC","Noto Sans SC",sans-serif;letter-spacing:.08em;padding:9px 15px;border-radius:999px;opacity:0;transform:translateY(6px);transition:opacity .25s,transform .25s;pointer-events:none}
+#zoom-badge.on{opacity:1;transform:translateY(0)}
+@media print{#zoom-badge{display:none}}
+</style>
+<script>
+(function(){
+  var area=document.getElementById('zoom-area');
+  if(!area||!window.matchMedia||!matchMedia('(pointer:fine)').matches)return;
+  var z=1,saved=1,badge=null,timer=null;
+  function show(){
+    if(!badge){badge=document.createElement('div');badge.id='zoom-badge';document.body.appendChild(badge)}
+    badge.textContent=Math.round(z*100)+'%';
+    badge.classList.add('on');
+    clearTimeout(timer);
+    timer=setTimeout(function(){badge.classList.remove('on')},900);
+  }
+  function apply(){area.style.zoom=z;show()}
+  document.addEventListener('wheel',function(e){
+    if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+    var t=e.target;
+    if(t&&t.closest&&(t.closest('.bar')||t.closest('#gate')))return;
+    e.preventDefault();
+    z=Math.min(3,Math.max(.3,z*(e.deltaY<0?1.12:1/1.12)));
+    apply();
+  },{passive:false});
+  area.addEventListener('dblclick',function(){z=1;apply()});
+  window.addEventListener('beforeprint',function(){saved=z;area.style.zoom=1});
+  window.addEventListener('afterprint',function(){area.style.zoom=saved});
+})();
+</script>
 
-<script src="assets/vendor/moveable.min.js"></script>
-<script src="editor.js"></script>
 
 </body>
 </html>
